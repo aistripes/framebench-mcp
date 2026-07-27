@@ -1,0 +1,14 @@
+{
+  "name": "framebench-mcp",
+  "version": "1.0.1",
+  "mcpName": "app.framebench/framebench",
+  "description": "Estimated game fps for any GPU or Apple Silicon chip, with the limiter and tweaks.",
+  "bin": { "framebench-mcp": "index.js" },
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "files": ["index.js", "server.json", "README.md"],
+  "keywords": ["mcp", "modelcontextprotocol", "gaming", "fps", "benchmark", "gpu", "steam"],
+  "homepage": "https://framebench.app",
+  "repository": { "type": "git", "url": "https://github.com/aistripes/framebench-mcp.git" },
+  "license": "MIT"
+}
